@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bonsai-demos — an abstract garden in WebGL2</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="loading">
+    <div class="loading-inner">
+      <span class="loading-dot"></span>
+      <div class="loading-brand">bonsai-demos</div>
+      <div class="loading-sub">growing…</div>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>bonsai-demos</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-scene="bonsai">bonsai</button>
+      <button class="tab" data-scene="waves">waves</button>
+      <button class="tab" data-scene="nebula">nebula</button>
+    </nav>
+    <div class="top-right">
+      <button class="icon-btn active" id="bloom-btn" title="Bloom (B)" aria-label="Toggle bloom">✦</button>
+      <button class="icon-btn" id="fs-btn" title="Fullscreen (F)" aria-label="Toggle fullscreen">⛶</button>
+    </div>
+  </header>
+
+  <aside class="panel" id="panel"></aside>
+
+  <div class="caption" id="caption"></div>
+
+  <div class="hints">drag to orbit · scroll to zoom · 1 2 3 switch · b bloom · f fullscreen</div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
